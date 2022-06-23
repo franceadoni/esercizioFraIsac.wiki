@@ -1,0 +1,1 @@
+questa è la wiki di sparide 
